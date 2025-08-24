@@ -1,0 +1,4 @@
+node_modules/
+*.local
+ocr-key.json
+functions/ocr-key.json
